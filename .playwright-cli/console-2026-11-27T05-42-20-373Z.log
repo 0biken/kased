@@ -1,0 +1,4 @@
+[    3418ms] [WARNING] Multiple versions of FeatureGateClients found on the current page.
+      The currently bound version is 0.0.0-development when module version 6.0.0 was loading. @ https://id-frontend.prod-east.frontend.public.atl-paas.net/assets/index.486f1079.js:46
+[    3885ms] [WARNING] {msg: An error has occurred checking the feature gate. Only the first occurrence of this error is logged., gateName: use_frontend_feature_encoding_sdk_platform, error: Error: Client must be initialized before using this method
+    at e.value (https://id-frontend.prod…} @ https://id-frontend.prod-east.frontend.public.atl-paas.net/assets/index.486f1079.js:39

@@ -1,0 +1,18 @@
+{
+  "schema": "kased.audit/v1",
+  "auditId": "inventory-after",
+  "revision": "f874ef479b38780068a489fdf4a2478e7c8cadfb5b4490da811dc9c153421cc2",
+  "completedAt": "2026-11-27T10:00:00.000Z",
+  "coverage": "complete",
+  "verdict": "pass",
+  "policyVersion": 1,
+  "findings": [
+    {
+      "fingerprint": "inventory",
+      "title": "Inventory incorrectly includes reserved units",
+      "status": "verified",
+      "evidence": "Expected 16, observed 16. Demonstration QA check.",
+      "source": "Available inventory calculation"
+    }
+  ]
+}

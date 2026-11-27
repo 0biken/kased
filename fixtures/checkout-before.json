@@ -1,0 +1,18 @@
+{
+  "schema": "kased.audit/v1",
+  "auditId": "checkout-before",
+  "revision": "d0e92a391eaeb202b81ac987a3f95e633c2796b9fc644a8db2f85da667a68284",
+  "completedAt": "2026-11-27T09:00:00.000Z",
+  "coverage": "complete",
+  "verdict": "fail",
+  "policyVersion": 1,
+  "findings": [
+    {
+      "fingerprint": "checkout",
+      "title": "Checkout omits the handling fee",
+      "status": "blocking",
+      "evidence": "Expected 1100, observed 1000. Demonstration QA check.",
+      "source": "Checkout total calculation"
+    }
+  ]
+}

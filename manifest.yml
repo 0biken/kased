@@ -1,0 +1,33 @@
+modules:
+  jira:projectPage:
+    - key: kased-release
+      resource: release
+      resolver:
+        function: resolver
+      render: native
+      title: Kased releases
+  jira:issuePanel:
+    - key: kased-evidence
+      resource: evidence
+      resolver:
+        function: resolver
+      render: native
+      title: Kased evidence
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: release
+    path: src/ui/release.jsx
+  - key: evidence
+    path: src/ui/evidence.jsx
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - storage:app
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/e8f2246e-624d-4fe3-8257-f038d42ad919
