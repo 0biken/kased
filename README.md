@@ -124,6 +124,7 @@ node scripts/generate-demo.cjs
    - Release readiness shows **Blocked** with `1 unresolved blocker`.
 4. Under **Release blockers**, choose an issue type and click **Create Jira issue** (or enter an existing issue key with Fix Version `1.0.0` to link it).
 5. Click the linked issue key and open **Kased evidence** on the issue.
+   - If the panel isn't shown, click **View app actions** (the app button below the issue title) and choose **Kased evidence**.
    - Confirm it displays **Unresolved blocker** with the failing evidence.
 6. Transition the Jira issue to **Done**, then return to **Kased releases** for `1.0.0`.
    - Confirm the release is **still Blocked** — closing the ticket does not clear the QA blocker.

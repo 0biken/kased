@@ -16,7 +16,7 @@ The original Kase repository provides the release gate, policy parser, and their
 
 1. Install the app in Jira and create a software project with a release version.
 2. Open Kased releases, select a version and import the checkout-before fixture. Open a Jira issue from the blocker.
-3. Open the issue's Kased evidence panel. Close the issue in Jira and confirm the release blocker remains visible.
+3. Open the issue's Kased evidence panel. If it isn't shown, click **View app actions** (the app button below the issue title) and choose **Kased evidence**. Close the issue in Jira and confirm the release blocker remains visible.
 4. Import the checkout-after fixture into the same version. Open the same Jira issue and confirm that the later build shows verified evidence.
 
 The fixture generator runs two small QA tests against before and after implementations. These fixtures demonstrate the product workflow using example projects.
